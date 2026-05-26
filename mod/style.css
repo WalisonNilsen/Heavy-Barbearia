@@ -1,0 +1,65 @@
+/* FUNÇÕES GERAIS */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: white;
+}
+
+body {
+  background-color: azure;
+}
+
+/* ========= */
+/* CABEÇALHO */
+header {
+  display: flex;
+  justify-content: space-between;
+  background-color: black;
+  height: 100px;
+  margin: 0;
+  padding: 0 30px;
+  box-shadow: 5px 5px 20px black;
+}
+
+/* LOGO */
+.logo {
+  width: 100px;
+  height: 100px;
+}
+
+.logo-texto {
+  display: flex;
+  flex-direction: row;
+}
+
+.texto-logo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  .titulo {
+    color: gold;
+  }
+}
+
+/* NAVBAR */
+.links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+/* BOTÃO AGENDAR */
+.div-agendar {
+  display: flex;
+  align-items: center;
+}
+
+.agendar {
+  color: black;
+  background-color: goldenrod;
+  border-radius: 5px;
+  padding: 10px;
+  border: 0 ;
+}
+/* ========= */
